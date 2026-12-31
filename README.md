@@ -115,15 +115,15 @@ Bank-Loan-Analysis/
 │   └── Finanacial Data.csv
 │
 ├── Excel/
-│   └── Bank_Loan_Analysis.xlsx
-│
-├── SQL/
-│   ├── Bank_Loan_Analysis.sql
-│   └── Query_Documentation.pdf
+│   └── Bank Loan Analysis.xlsx
 │
 ├── Images/
 │   ├── Summary_Dashboard.PNG
 │   └── Overview_Dashboard.PNG
+│
+├── SQL/
+│   ├── Bank_Loan_Analysis.sql
+│   └── Query_Documentation.pdf
 │
 └── README.md
 ```

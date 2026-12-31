@@ -109,10 +109,10 @@ Developed two interactive dashboards to monitor and visualize loan performance.
 ## Repository Structure
 
 ```text
-Bank-Loan-Analysis-SQL-Excel/
+Bank-Loan-Analysis/
 │
 ├── Dataset/
-│   └── financial_loan_data.xlsx
+│   └── Finanacial Data.csv
 │
 ├── Excel/
 │   └── Bank_Loan_Analysis.xlsx
